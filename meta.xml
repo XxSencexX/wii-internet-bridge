@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<app version="1">
+  <name>Wii Internet Bridge</name>
+  <coder>Wii Internet Bridge contributors</coder>
+  <version>0.1.0</version>
+  <release_date>20261220</release_date>
+  <short_description>Open network utility for Wii homebrew</short_description>
+  <long_description>Initializes the Wii network and runs a small HTTP connectivity test. Independent homebrew software; not affiliated with Nintendo.</long_description>
+</app>
+
